@@ -87,4 +87,4 @@ def explain_image(images_bytes, question, tutor=TUTOR, max_tokens=700):
     except Exception as e:
         if "429" in str(e):
             return None, "⚠️ Unauthorized. Please check your Groq API key in config.py."
-        return None, f" error while reading the photo: {type(e).__name__}: {str(e) [:200]}
+        return None, f" error while reading the photo: {type(e).__name__}: {str(e) [:200]}"
